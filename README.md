@@ -7,3 +7,7 @@ Passionate about clean code, collaboration, and continuous learning. Skilled in 
 
 
 > *"Committed to growth, innovation, and collaboration through tech."*
+
+## More
+
+More projects and engineering notes: [ThinkSpace](https://thinkspace.tund.uk/)
