@@ -10,4 +10,4 @@ Passionate about clean code, collaboration, and continuous learning. Skilled in 
 
 ## More
 
-More projects and engineering notes: [ThinkSpace](https://thinkspace.tund.uk/)
+More projects and engineering notes: [Oprekan](https://oprekan.tund.uk/)
